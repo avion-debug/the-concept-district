@@ -3,21 +3,15 @@ type DistrictMarkProps = {
   title?: string;
 };
 
-export function DistrictMark({ className, title = "The Concept District mark" }: DistrictMarkProps) {
+export function DistrictMark({ className, title = "" }: DistrictMarkProps) {
   return (
-    <svg
+    <img
       className={className}
-      viewBox="0 0 64 64"
-      role="img"
-      aria-label={title}
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <title>{title}</title>
-      <rect x="3" y="5" width="27" height="25" fill="currentColor" />
-      <rect x="34" y="3" width="27" height="27" fill="currentColor" />
-      <rect x="5" y="34" width="25" height="27" fill="currentColor" />
-      <rect x="34" y="34" width="27" height="27" fill="#F2AD63" />
-    </svg>
+      src="/brand/tcd-logo.png"
+      alt={title}
+      width={512}
+      height={512}
+    />
   );
 }
 

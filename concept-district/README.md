@@ -6,7 +6,7 @@ Independent editorial website for The Concept District (TCD), founded by Avion B
 
 ## What this site includes
 
-- Editorial homepage with the original four-block District mark
+- Editorial homepage with the approved Concept District logo
 - Interactive explorer for the five districts
 - Upcoming / concept programming for *Concept District Tonight*
 - Founding philosophy and founder introduction
