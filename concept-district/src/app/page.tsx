@@ -67,8 +67,12 @@ export default function Home() {
 
         <section className="section" id="about">
           <div className="section-heading">
-            <p className="kicker">Founding philosophy</p>
+            <p className="kicker">Philosophy</p>
             <h2>How the District talks.</h2>
+            <p>
+              Honest conversation, a clear point of view, and room for more than one interest at a
+              time.
+            </p>
           </div>
           <ol className="principle-grid">
             {principles.map((principle, index) => (
@@ -79,23 +83,6 @@ export default function Home() {
               </li>
             ))}
           </ol>
-
-          <article className="founder">
-            <p className="kicker">Founder</p>
-            <h2>Avion Bryant</h2>
-            <p>
-              Avion Bryant is a technology executive, U.S. Army veteran, and broad-interest host
-              based in Joplin, Missouri. He follows sports, entertainment, anime, gaming, and
-              emerging technology with the same appetite, and The Concept District is the
-              independent home for those conversations.
-            </p>
-            <p>
-              The District starts with Avion as host, and it is built for more voices: guests,
-              collaborators, and anyone who wants to join a conversation that can hold more than
-              one interest at a time.
-            </p>
-            <p className="signoff">That&apos;s my perspective. What&apos;s yours? I&apos;ll see you in the District.</p>
-          </article>
         </section>
 
         <section className="section section-join" id="join">

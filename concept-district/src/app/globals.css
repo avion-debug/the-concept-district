@@ -233,7 +233,6 @@ textarea {
 .hero h1,
 .manifesto h2,
 .section h2,
-.founder h2,
 .join-layout h2,
 .district-feature h3 {
   font-family: var(--font-display), Georgia, serif;
@@ -310,7 +309,6 @@ textarea {
 
 .manifesto h2,
 .section h2,
-.founder h2,
 .join-layout h2 {
   font-size: clamp(2.2rem, 5vw, 4rem);
   margin: 0.55rem 0 1.25rem;
@@ -319,7 +317,6 @@ textarea {
 
 .manifesto p:last-child,
 .section-heading p,
-.founder p,
 .join-layout p,
 .district-feature p {
   max-width: 62ch;
@@ -356,7 +353,6 @@ textarea {
 .district-card,
 .district-feature,
 .principle-grid li,
-.founder,
 .join-form,
 .join-success {
   background: var(--offwhite);
@@ -395,10 +391,6 @@ textarea {
 
 .district-tagline {
   margin-bottom: 0.85rem;
-}
-
-.founder p + p {
-  margin-top: 1rem;
 }
 
 .district-card em,
@@ -448,13 +440,11 @@ textarea {
 }
 
 .principle-note,
-.muted-note,
-.signoff {
+.muted-note {
   margin-top: 0.7rem;
 }
 
-.principle-note,
-.signoff {
+.principle-note {
   font-family: var(--font-display), Georgia, serif;
   font-style: italic;
   color: var(--ink);
@@ -481,15 +471,6 @@ textarea {
 .principle-grid p {
   color: var(--muted);
   margin-top: 0.5rem;
-}
-
-.founder {
-  margin-top: 2.5rem;
-  padding: 1.8rem;
-}
-
-.founder h2 {
-  max-width: none;
 }
 
 .section-join {
