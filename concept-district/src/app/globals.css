@@ -5,7 +5,6 @@
   --amber: #f2ad63;
   --muted: #55554f;
   --divider: #ceccc4;
-  --ink-soft: #1d201e;
   --shadow: 0 24px 60px rgba(20, 22, 21, 0.18);
 }
 
@@ -211,9 +210,7 @@ textarea {
 .welcome,
 .kicker,
 .territory,
-.status-pill,
-.district-index,
-.episode-number {
+.district-index {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   font-size: 0.74rem;
@@ -229,7 +226,6 @@ textarea {
 }
 
 .hero .kicker,
-.section-dark .kicker,
 .site-header .kicker {
   color: var(--amber);
 }
@@ -239,9 +235,7 @@ textarea {
 .section h2,
 .founder h2,
 .join-layout h2,
-.district-feature h3,
-.show-card h3,
-.episode-list h3 {
+.district-feature h3 {
   font-family: var(--font-display), Georgia, serif;
   font-weight: 560;
   letter-spacing: -0.03em;
@@ -310,10 +304,6 @@ textarea {
   padding: 5rem 0;
 }
 
-.section-dark {
-  padding: 5rem max(1.25rem, calc((100% - 1120px) / 2));
-}
-
 .manifesto {
   border-bottom: 1px solid var(--divider);
 }
@@ -331,7 +321,6 @@ textarea {
 .section-heading p,
 .founder p,
 .join-layout p,
-.show-card p,
 .district-feature p {
   max-width: 62ch;
   color: var(--muted);
@@ -340,10 +329,6 @@ textarea {
 
 .section-heading {
   margin-bottom: 2rem;
-}
-
-.section-heading.compact {
-  margin-top: 3.5rem;
 }
 
 .filter-chip {
@@ -370,12 +355,10 @@ textarea {
 
 .district-card,
 .district-feature,
-.show-card,
 .principle-grid li,
 .founder,
 .join-form,
-.join-success,
-.episode-list li {
+.join-success {
   background: var(--offwhite);
   border: 1px solid var(--divider);
 }
@@ -399,8 +382,6 @@ textarea {
 
 .district-card strong,
 .district-feature h3,
-.show-card h3,
-.episode-list h3,
 .principle-grid h3,
 .join-success h3 {
   font-family: var(--font-display), Georgia, serif;
@@ -438,7 +419,6 @@ textarea {
 }
 
 .district-columns,
-.show-grid,
 .join-layout,
 .principle-grid {
   display: grid;
@@ -446,153 +426,43 @@ textarea {
 }
 
 .district-columns,
-.show-grid,
 .join-layout {
   grid-template-columns: 1.1fr 0.9fr;
   margin-top: 1.5rem;
 }
 
-.district-feature h4,
-.structure-block h3 {
+.district-columns-single {
+  grid-template-columns: 1fr;
+}
+
+.district-feature h4 {
   margin-bottom: 0.7rem;
   font-size: 0.95rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
-.district-feature ul,
-.show-card ul,
-.clip-prompts ul {
+.district-feature ul {
   padding-left: 1.1rem;
   color: var(--muted);
 }
 
-.format-list {
-  list-style: none;
-  padding-left: 0;
-}
-
-.format-list li,
 .principle-note,
 .muted-note,
-.audience-q,
 .signoff {
   margin-top: 0.7rem;
 }
 
-.format-list strong {
-  display: block;
-  color: var(--ink);
-}
-
 .principle-note,
 .signoff {
   font-family: var(--font-display), Georgia, serif;
   font-style: italic;
   color: var(--ink);
-}
-
-.section-dark {
-  width: 100%;
-  background: var(--ink);
-  color: var(--offwhite);
-}
-
-.section-dark .section-heading p,
-.section-dark .show-card p,
-.section-dark .show-card li,
-.section-dark .episode-list p,
-.section-dark .muted-note,
-.section-dark .clip-prompts li {
-  color: rgba(249, 248, 244, 0.88);
-}
-
-.section-dark .filter-chip {
-  border-color: rgba(249, 248, 244, 0.22);
-  color: var(--offwhite);
-}
-
-.section-dark .filter-chip.is-active,
-.section-dark .filter-chip:hover {
-  background: var(--amber);
-  color: var(--ink);
-  border-color: var(--amber);
-}
-
-.show-card,
-.section-dark .episode-list li {
-  background: var(--ink-soft);
-  border-color: rgba(249, 248, 244, 0.12);
-  padding: 1.4rem;
-}
-
-.status-pill,
-.section-dark .show-card .status-pill {
-  display: inline-block;
-  color: var(--ink);
-  background: var(--amber);
-  padding: 0.28rem 0.55rem;
-  margin-bottom: 0.9rem;
-  max-width: 100%;
-}
-
-.show-card h3,
-.episode-list h3 {
-  color: var(--offwhite);
-  margin-bottom: 0.7rem;
-}
-
-.show-card blockquote,
-.hook {
-  margin: 1rem 0;
-  padding-left: 1rem;
-  border-left: 2px solid var(--amber);
-  font-family: var(--font-display), Georgia, serif;
-  font-style: italic;
-  color: var(--offwhite);
-}
-
-.structure-block {
-  margin-top: 2rem;
-}
-
-.structure-row {
-  display: grid;
-  grid-template-columns: 1.3fr 0.6fr 1.6fr;
-  gap: 1rem;
-  padding: 0.85rem 0;
-  border-top: 1px solid rgba(249, 248, 244, 0.12);
-}
-
-.episode-list {
-  list-style: none;
-  display: grid;
-  gap: 0.8rem;
-}
-
-.episode-list li {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 1rem;
-}
-
-.episode-number {
-  color: var(--amber);
 }
 
 .district-index,
 .principle-grid span {
   color: #8a5420;
-}
-
-.clip-prompts {
-  margin-top: 2.5rem;
-}
-
-.clip-prompts ul {
-  display: grid;
-  gap: 0.45rem;
-  margin-top: 0.8rem;
 }
 
 .principle-grid {
@@ -730,11 +600,9 @@ textarea {
 
   .district-grid,
   .district-columns,
-  .show-grid,
   .join-layout,
   .principle-grid,
   .form-grid,
-  .structure-row,
   .site-footer {
     grid-template-columns: 1fr;
   }
@@ -751,10 +619,6 @@ textarea {
 
   .hero-brand {
     display: none;
-  }
-
-  .section-dark {
-    padding: 3.4rem 1.15rem;
   }
 
   .hero-copy {
@@ -782,9 +646,5 @@ textarea {
   .manifesto,
   .section {
     padding: 3.4rem 0;
-  }
-
-  .section-dark {
-    padding: 3.4rem 1.15rem;
   }
 }

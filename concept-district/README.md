@@ -7,12 +7,9 @@ Independent editorial website for The Concept District (TCD), founded by Avion B
 ## What this site includes
 
 - Editorial homepage with the approved Concept District logo
-- Interactive explorer for the five districts
-- Upcoming / concept programming for *Concept District Tonight*
+- The five districts: The Arena, The Screening Room, The Signal, The Block, and The Daily District
 - Founding philosophy and founder introduction
-- Waitlist and topic-suggestion form
-
-Programming on this site is labeled as concept work. Nothing here claims published episodes, audience metrics, or sponsorships.
+- Topic suggestion form
 
 ## Local development
 

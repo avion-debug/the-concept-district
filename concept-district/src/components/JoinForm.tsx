@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { districtOptions } from "@/lib/content";
-import type { JoinErrors } from "@/lib/join";
+import { normalizeJoinInput, validateJoinInput, type JoinErrors } from "@/lib/join";
 
 const initial = {
   name: "",
@@ -20,6 +20,15 @@ export function JoinForm() {
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    const input = normalizeJoinInput(values);
+    const clientErrors = validateJoinInput(input);
+    if (Object.keys(clientErrors).length > 0) {
+      setErrors(clientErrors);
+      setStatus("error");
+      setMessage("Please check the form and try again.");
+      return;
+    }
+
     setStatus("submitting");
     setErrors({});
     setMessage("");
@@ -28,7 +37,7 @@ export function JoinForm() {
       const response = await fetch("/api/join", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(values),
+        body: JSON.stringify(input),
       });
       const payload = (await response.json()) as {
         ok?: boolean;
@@ -148,7 +157,7 @@ export function JoinForm() {
           name="topic"
           rows={5}
           maxLength={1000}
-          placeholder="A conversation you want to hear, or leave this blank to join the waitlist."
+          placeholder="A conversation you want to hear, or leave this blank to stay in touch."
           value={values.topic}
           onChange={(event) => {
             setValues((current) => ({ ...current, topic: event.target.value }));
@@ -178,7 +187,7 @@ export function JoinForm() {
         </label>
       </div>
       <p className="form-note">
-        We collect only your name, email, preferred District, and topic note. No passwords. No spam list theater.
+        We collect your name, email, preferred District, and an optional topic note.
       </p>
       {status === "error" && message ? (
         <p className="form-error" role="alert">
@@ -186,7 +195,7 @@ export function JoinForm() {
         </p>
       ) : null}
       <button className="button button-primary" type="submit" disabled={status === "submitting"}>
-        {status === "submitting" ? "Sending…" : "Join the District"}
+        {status === "submitting" ? "Sending" : "Join the District"}
       </button>
     </form>
   );

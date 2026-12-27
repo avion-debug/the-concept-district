@@ -43,27 +43,15 @@ export function DistrictExplorer() {
           <h3>{selected.name}</h3>
           <p className="district-tagline">{selected.tagline}</p>
           <p className="lede">{selected.purpose}</p>
-          <div className="district-columns">
+          <div className="district-columns district-columns-single">
             <div>
-              <h4>Coverage</h4>
+              <h4>What lives here</h4>
               <ul>
                 {selected.coverage.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-            </div>
-            <div>
-              <h4>Recurring formats</h4>
-              <ul className="format-list">
-                {selected.formats.map((format) => (
-                  <li key={format.name}>
-                    <strong>{format.name}</strong>
-                    <span>{format.detail}</span>
-                  </li>
-                ))}
-              </ul>
               <p className="principle-note">{selected.principle}</p>
-              {"note" in selected && selected.note ? <p className="muted-note">{selected.note}</p> : null}
             </div>
           </div>
         </article>

@@ -16,7 +16,7 @@ const sans = Outfit({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://theconceptdistrict.com"),
-  title: "The Concept District — Where perspectives meet.",
+  title: "The Concept District: Where perspectives meet.",
   description:
     "Independent media for sports, entertainment, AI, culture, and everyday life. Welcome to the District.",
   icons: {

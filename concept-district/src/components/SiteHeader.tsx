@@ -5,7 +5,6 @@ import { DistrictMark, Wordmark } from "./DistrictMark";
 
 const links = [
   { href: "#districts", label: "Districts" },
-  { href: "#show", label: "The show" },
   { href: "#about", label: "About" },
   { href: "#join", label: "Join" },
 ];
