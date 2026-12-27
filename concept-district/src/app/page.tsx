@@ -75,10 +75,11 @@ export default function Home() {
         <section className="section section-dark" id="show">
           <div className="section-heading">
             <p className="kicker">Upcoming / Concept Programming</p>
-            <h2>The District Live</h2>
+            <h2>{brand.flagshipShow}</h2>
             <p>
-              Proposed flagship show. Not yet recorded or launched. The initial program may be
-              recorded rather than broadcast live; the name is a working creative choice.
+              Proposed flagship show. Not yet recorded or launched. {brand.flagshipShow} is a
+              working title for the long-form conversation, and it is not a promise that episodes
+              are broadcast live.
             </p>
           </div>
 

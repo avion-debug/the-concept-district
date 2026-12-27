@@ -6,6 +6,7 @@ export const brand = {
   welcome: "Welcome to the District.",
   supporting: "One destination. Different perspectives.",
   territory: ["Sports", "Entertainment", "AI & Tech", "Life & Culture", "Current Events"],
+  flagshipShow: "Concept District Tonight",
 } as const;
 
 export const districts = [
