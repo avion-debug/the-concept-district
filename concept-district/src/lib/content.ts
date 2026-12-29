@@ -6,6 +6,8 @@ export const brand = {
   welcome: "Welcome to the District.",
   supporting: "One destination. Different perspectives.",
   territory: ["Sports", "Entertainment", "AI & Tech", "Life & Culture", "Current Events"],
+  xHandle: "@theconceptdist",
+  xUrl: "https://x.com/theconceptdist",
 } as const;
 
 export const districts = [
