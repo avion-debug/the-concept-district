@@ -164,6 +164,48 @@ textarea {
   padding: 0.45rem 0.8rem;
 }
 
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: inherit;
+}
+
+.social-link svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex: none;
+}
+
+.nav-social {
+  color: rgba(249, 248, 244, 0.82);
+}
+
+.nav-social span {
+  display: none;
+}
+
+.nav-social:hover,
+.nav-social:focus-visible {
+  color: var(--amber);
+}
+
+.footer-follow {
+  display: grid;
+  gap: 0.55rem;
+  justify-items: start;
+}
+
+.footer-social {
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.footer-social:hover,
+.footer-social:focus-visible {
+  color: #8a5420;
+}
+
 .nav-toggle {
   display: none;
   background: transparent;
@@ -519,7 +561,8 @@ textarea {
 .filter-chip:focus-visible,
 .district-card:focus-visible,
 .nav-toggle:focus-visible,
-.site-nav a:focus-visible {
+.site-nav a:focus-visible,
+.social-link:focus-visible {
   outline: 2px solid var(--amber);
   outline-offset: 2px;
 }
@@ -577,6 +620,10 @@ textarea {
 
   .site-nav.is-open {
     display: flex;
+  }
+
+  .nav-social span {
+    display: inline;
   }
 
   .district-grid,

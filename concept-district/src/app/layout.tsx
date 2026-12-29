@@ -41,6 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@theconceptdist",
+    creator: "@theconceptdist",
     title: "The Concept District",
     description:
       "Independent media for sports, entertainment, AI, culture, and everyday life. Welcome to the District.",

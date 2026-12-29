@@ -10,6 +10,7 @@ Independent editorial website for The Concept District (TCD).
 - The five districts: The Arena, The Screening Room, The Signal, The Block, and The Daily District
 - District philosophy
 - Topic suggestion form
+- Link to @theconceptdist on X
 
 ## Local development
 

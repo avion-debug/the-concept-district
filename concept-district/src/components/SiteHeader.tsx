@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { DistrictMark, Wordmark } from "./DistrictMark";
+import { XLink } from "./XLink";
 
 const links = [
   { href: "#districts", label: "Districts" },
@@ -40,6 +41,7 @@ export function SiteHeader() {
           <a className="nav-cta" href="#join" onClick={() => setOpen(false)}>
             Suggest a topic
           </a>
+          <XLink className="nav-social" showHandle onClick={() => setOpen(false)} />
         </nav>
       </div>
     </header>

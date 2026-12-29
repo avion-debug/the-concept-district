@@ -3,6 +3,7 @@ import { DistrictExplorer } from "@/components/DistrictExplorer";
 import { DistrictMark, Wordmark } from "@/components/DistrictMark";
 import { JoinForm } from "@/components/JoinForm";
 import { SiteHeader } from "@/components/SiteHeader";
+import { XLink } from "@/components/XLink";
 import { brand, principles } from "@/lib/content";
 
 export default function Home() {
@@ -107,7 +108,10 @@ export default function Home() {
             <p>{brand.tagline}</p>
           </div>
         </div>
-        <p>See you in the District.</p>
+        <div className="footer-follow">
+          <p>See you in the District.</p>
+          <XLink className="footer-social" showHandle />
+        </div>
         <p className="copyright">© 2026 The Concept District. Independent media.</p>
       </footer>
     </>
