@@ -413,10 +413,6 @@ textarea {
   border-top: 4px solid var(--district);
 }
 
-.district-card:nth-child(4),
-.district-card:nth-child(5) {
-  grid-column: span 3;
-}
 
 .district-card strong,
 .district-feature h3,
@@ -635,9 +631,7 @@ textarea {
     grid-template-columns: 1fr;
   }
 
-  .district-card,
-  .district-card:nth-child(4),
-  .district-card:nth-child(5) {
+  .district-card {
     grid-column: auto;
   }
 

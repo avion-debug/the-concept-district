@@ -5,7 +5,7 @@ export const brand = {
   tagline: "Where perspectives meet.",
   welcome: "Welcome to the District.",
   supporting: "One destination. Different perspectives.",
-  territory: ["Sports", "Entertainment", "AI & Tech", "Life & Culture", "Current Events"],
+  territory: ["Sports", "Entertainment", "AI & Tech", "Life & Culture", "Current Events", "Geopolitics"],
   xHandle: "@theconceptdist",
   xUrl: "https://x.com/theconceptdist",
 } as const;
@@ -97,6 +97,23 @@ export const districts = [
       "Practical implications for everyday people.",
     ],
     principle: "Confirmed facts, interpretation, and speculation stay distinct. Errors get corrected openly.",
+  },
+  {
+    id: "global-desk",
+    name: "The Global Desk",
+    category: "Geopolitics",
+    tagline: "The world, in context.",
+    color: "#2B3544",
+    purpose:
+      "Global events and power shifts, explained with sourced facts and open questions, never a side.",
+    coverage: [
+      "International conflicts and diplomacy.",
+      "Space, security, and defense in plain language.",
+      "Elections and alliances around the world.",
+      "What global events mean for everyday life.",
+    ],
+    principle:
+      "Lead with sourced facts, keep interpretation labeled, and leave room for open questions.",
   },
 ] as const;
 

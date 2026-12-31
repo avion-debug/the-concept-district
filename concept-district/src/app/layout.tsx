@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://theconceptdistrict.com"),
   title: "The Concept District: Where perspectives meet.",
   description:
-    "Independent media for sports, entertainment, AI, culture, and everyday life. Welcome to the District.",
+    "Independent media for sports, entertainment, AI, culture, everyday life, and geopolitics. Welcome to the District.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "48x48" },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "The Concept District",
     description:
-      "Independent media for sports, entertainment, AI, culture, and everyday life. Welcome to the District.",
+      "Independent media for sports, entertainment, AI, culture, everyday life, and geopolitics. Welcome to the District.",
     images: [
       {
         url: "/og-image.png",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     creator: "@theconceptdist",
     title: "The Concept District",
     description:
-      "Independent media for sports, entertainment, AI, culture, and everyday life. Welcome to the District.",
+      "Independent media for sports, entertainment, AI, culture, everyday life, and geopolitics. Welcome to the District.",
     images: ["/og-image.png"],
   },
 };
