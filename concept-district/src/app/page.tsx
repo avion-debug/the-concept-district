@@ -35,7 +35,7 @@ export default function Home() {
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#districts">
-                Explore the five districts
+                Explore the six districts
               </a>
               <a className="button button-ghost" href="#join">
                 Suggest a topic
@@ -49,14 +49,14 @@ export default function Home() {
           <h2>One destination. Different perspectives.</h2>
           <p>
             The Concept District is an independent media destination for people who care about more
-            than one thing. Sports, the screen, artificial intelligence, culture, and everyday life
-            belong in the same conversation, told with honesty and a point of view.
+            than one thing. Sports, the screen, artificial intelligence, culture, everyday life, and
+            global events belong in the same conversation, told with honesty and a point of view.
           </p>
         </section>
 
         <section className="section" id="districts">
           <div className="section-heading">
-            <p className="kicker">The five districts</p>
+            <p className="kicker">The six districts</p>
             <h2>Neighborhoods, not silos.</h2>
             <p>
               Each district has its own name, tagline, and point of view. Start with the subject

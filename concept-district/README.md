@@ -7,7 +7,7 @@ Independent editorial website for The Concept District (TCD).
 ## What this site includes
 
 - Editorial homepage with the approved Concept District logo
-- The five districts: The Arena, The Screening Room, The Signal, The Block, and The Daily District
+- The six districts: The Arena, The Screening Room, The Signal, The Block, The Daily District, and The Global Desk
 - District philosophy
 - Topic suggestion form
 - Link to @theconceptdist on X

@@ -4,6 +4,7 @@ const DISTRICT_IDS = new Set([
   "signal",
   "block",
   "daily-district",
+  "global-desk",
   "across",
 ]);
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
